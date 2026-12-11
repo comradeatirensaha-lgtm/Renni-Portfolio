@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="RENNI by Victor Bassey — men's fashion, tailoring and occasion wear in Uyo, Akwa Ibom State.">
+    <title>RENNI | Men's Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="renni-preloader" id="renniPreloader" aria-label="Loading RENNI website">
+    <div class="preloader-content">
+        <div class="preloader-monogram">R</div>
+
+        <div class="preloader-brand">RENNI</div>
+
+        <div class="preloader-tagline">THE ART OF PERSONAL STYLE</div>
+
+        <div class="preloader-progress">
+            <span id="preloaderBar"></span>
+        </div>
+
+        <div class="preloader-status">
+            <span id="preloaderPercent">00</span>
+            <span>CRAFTING YOUR EXPERIENCE</span>
+        </div>
+    </div>
+
+    <div class="preloader-bottom">BY VICTOR BASSEY</div>
+</div>
+
+    <header>
+        <nav class="container" aria-label="Main navigation">
+            <a class="logo" href="#home" aria-label="RENNI home">
+                <span>RENNI</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+                MENU ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#styles">Your Style</a>
+                <a href="#location">Location</a>
+                <a href="#booking">Book a Fitting</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+       
+        <section class="hero" id="home" aria-label="RENNI fashion highlights">
+            <article class="hero-slide active"
+                style="background-image:url('https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=2000&q=90')">
+                <div class="hero-content">
+                    <span class="eyebrow">RENNI BY VICTOR BASSEY</span>
+                    <h1>Made to<br>wear <em>well.</em></h1>
+                    <p>Thoughtful menswear for the man who values fit, confidence and a distinctive personal style.</p>
+                    <div class="hero-actions">
+                        <a class="btn" href="#collections">Explore Collections ↗</a>
+                        <a class="btn btn-outline" href="#booking">Book a Fitting</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="hero-slide"
+                style="background-image:url('https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=2000&q=90')">
+                <div class="hero-content">
+                    <span class="eyebrow">THE ART OF TAILORING</span>
+                    <h1>Sharp fit.<br><em>Strong</em> presence.</h1>
+                    <p>Discover tailored looks designed to help you feel composed, confident and ready for the room.</p>
+                    <div class="hero-actions">
+                        <a class="btn" href="#styles">Find Your Style ↗</a>
+                        <a class="btn btn-outline" href="#booking">Talk to RENNI</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="hero-slide"
+                style="background-image:url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=2000&q=90')">
+                <div class="hero-content">
+                    <span class="eyebrow">FOR EVERY OCCASION</span>
+                    <h1>Your moment.<br><em>Your look.</em></h1>
+                    <p>From celebrations to important meetings, find menswear that makes the occasion yours.</p>
+                    <div class="hero-actions">
+                        <a class="btn" href="#booking">Start Your Order ↗</a>
+                        <a class="btn btn-outline" href="#location">Find Us</a>
+                    </div>
+                </div>
+            </article>
+
+            <div class="hero-controls" aria-label="Choose hero slide">
+                <button class="hero-dot active" data-slide="0" aria-label="Show slide 1"></button>
+                <button class="hero-dot" data-slide="1" aria-label="Show slide 2"></button>
+                <button class="hero-dot" data-slide="2" aria-label="Show slide 3"></button>
+                <span class="hero-count" id="heroCount">01 / 03</span>
+            </div>
+        </section>
+
+        <section class="intro-strip">
+            <div class="intro-inner container">
+                <div class="intro-item">
+                    <span class="intro-number">01</span>
+                    <div><strong>Made for You</strong><span>Personal style, considered fit</span></div>
+                </div>
+                <div class="intro-item">
+                    <span class="intro-number">02</span>
+                    <div><strong>Every Occasion</strong><span>From everyday to standout moments</span></div>
+                </div>
+                <div class="intro-item">
+                    <span class="intro-number">03</span>
+                    <div><strong>Uyo, Akwa Ibom</strong><span>Local service with a refined finish</span></div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="collections" id="collections">
+            <div class="container">
+                <div class="section-heading-row">
+                    <div>
+                        <span class="eyebrow">THE RENNI EDIT</span>
+                        <h2 class="section-title" style="font-family: 'Courier New', Courier, monospace;">Style with<br>intention.</h2>
+                    </div>
+                    <div>
+                        <p class="section-copy">Explore menswear inspiration for different moments in your life. Contact
+                            RENNI to discuss your preferred look, fabric and fitting requirements.</p>
+                        <a class="text-link" style="color:#111" href="#booking">Discuss Your Look ↗</a>
+                    </div>
+                </div>
+
+                <div class="collection-grid">
+                    <article class="collection-card">
+                        <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=900&q=85"
+                            alt="Classic men's suit" loading="lazy">
+                        <div class="collection-info">
+                            <small>01 / TIMELESS</small>
+                            <h3>Sharp Suits</h3>
+                            <p>Clean lines and confident tailoring.</p>
+                            <a class="text-link" href="#booking">Enquire Now ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="collection-card">
+                        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=85"
+                            alt="Modern men's tailored outfit" loading="lazy">
+                        <div class="collection-info">
+                            <small>02 / DISTINCTIVE</small>
+                            <h3>Occasion Wear</h3>
+                            <p>Looks for celebrations and special days.</p>
+                            <a class="text-link" href="#booking">Enquire Now ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="collection-card">
+                        <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=900&q=85"
+                            alt="Smart casual menswear" loading="lazy">
+                        <div class="collection-info">
+                            <small>03 / EVERYDAY</small>
+                            <h3>Smart Casual</h3>
+                            <p>Easy to wear, polished by design.</p>
+                            <a class="text-link" href="#booking">Enquire Now ↗</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="style-section" id="styles">
+            <div class="style-heading">
+                <span class="eyebrow">FIND YOUR LOOK</span>
+                <h2 style="font-family: 'Courier New', Courier, monospace;">What's Your <span>Style?</span></h2>
+                <p>From everyday confidence to unforgettable occasions, find the look that speaks for you.</p>
+            </div>
+
+            <div class="style-carousel" aria-label="Men's fashion style carousel">
+                <div class="style-track">
+             
+                    <article class="style-card">
+                        <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=700&q=85"
+                            alt="Classic men's suit" loading="lazy">
+                        <div class="style-card-overlay">
+                            <span>01</span>
+                            <h3>The Classic Gentleman</h3>
+                            <p>Timeless suits. Effortless confidence.</p>
+                        </div>
+                    </article>
+
+                    <article class="style-card">
+                        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=85"
+                            alt="Modern tailored menswear" loading="lazy">
+                        <div class="style-card-overlay">
+                            <span>02</span>
+                            <h3>Modern Luxury</h3>
+                            <p>Sharp cuts. A bold presence.</p>
+                        </div>
+                    </article>
+
+                    <article class="style-card">
+                        <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=700&q=85"
+                            alt="Smart casual men's fashion" loading="lazy">
+                        <div class="style-card-overlay">
+                            <span>03</span>
+                            <h3>Smart Casual</h3>
+                            <p>Relaxed style, refined finish.</p>
+                        </div>
+                    </article>
+
+                    <article class="style-card">
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=700&q=85"
+                            alt="Elegant formal menswear" loading="lazy">
+                        <div class="style-card-overlay">
+                            <span>04</span>
+                            <h3>Occasion Ready</h3>
+                            <p>Made to stand out when it matters.</p>
+                        </div>
+                    </article>
+
+                  
+                    <article class="style-card" aria-hidden="true">
+                        <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=700&q=85"
+                            alt="" loading="lazy">
+                        <div class="style-card-overlay">
+                            <span>01</span>
+                            <h3>The Classic Gentleman</h3>
+                            <p>Timeless suits. Effortless confidence.</p>
+                        </div>
+                    </article>
+
+                    <article class="style-card" aria-hidden="true">
+                        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=85"
+                            alt="" loading="lazy">
+                        <div class="style-card-overlay">
+                            <span>02</span>
+                            <h3>Modern Luxury</h3>
+                            <p>Sharp cuts. A bold presence.</p>
+                        </div>
+                    </article>
+
+                    <article class="style-card" aria-hidden="true">
+                        <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=700&q=85"
+                            alt="" loading="lazy">
+                        <div class="style-card-overlay">
+                            <span>03</span>
+                            <h3>Smart Casual</h3>
+                            <p>Relaxed style, refined finish.</p>
+                        </div>
+                    </article>
+
+                    <article class="style-card" aria-hidden="true">
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=700&q=85"
+                            alt="" loading="lazy">
+                        <div class="style-card-overlay">
+                            <span>04</span>
+                            <h3>Occasion Ready</h3>
+                            <p>Made to stand out when it matters.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="style-footer">
+                <p>Your style. Your statement. Your RENNI.</p>
+                <a href="#booking" class="style-cta">Create Your Look <span>↗</span></a>
+            </div>
+        </section>
+
+        <section class="booking-banner" id="booking">
+            <div class="booking-inner">
+                <span class="eyebrow">LET'S CREATE YOUR LOOK</span>
+                <h2 class="section-title" style="font-family: 'Courier New', Courier, monospace;">Good style starts<br>with a conversation.</h2>
+                <p>Tell us what you have in mind, the occasion you're dressing for and the style you want. Contact RENNI
+                    to discuss your order or arrange a fitting.</p>
+
+                <a class="btn"
+                    href="https://wa.me/2347015338203?text=Hello%20RENNI%2C%20I%27d%20like%20to%20discuss%20a%20menswear%20order."
+                    target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
+            </div>
+        </section>
+
+        <section class="location-section" id="location">
+            <div class="container location-grid">
+                <div>
+                    <span class="eyebrow">COME FIND RENNI</span>
+                    <h2 class="section-title" style="font-family: 'Courier New', Courier, monospace;">Visit us<br>in Uyo.</h2>
+                    <p class="section-copy">For enquiries and fitting arrangements, use the map below or contact RENNI
+                        before visiting to confirm the exact address.</p>
+
+                    <div class="location-details">
+                        <div class="location-detail">
+                            <span class="location-icon" aria-hidden="true" style="text-align: center;font-size: 27px;font-weight: bold;">⌖</span>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Aka Itiam, Uyo, Akwa Ibom State, Nigeria</span>
+                            </div>
+                        </div>
+
+                        <div class="location-detail">
+                            <span class="location-icon" aria-hidden="true"style="text-align: center;font-size: 25px;font-weight:bold">◷</span>
+                            <div>
+                                <strong>Appointments</strong>
+                                <span>Contact us to arrange a fitting or consultation.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a class="btn"
+                        href="https://www.google.com/maps/search/?api=1&query=Aka%20Itiam%2C%20Uyo%2C%20Akwa%20Ibom%20State%2C%20Nigeria"
+                        target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>
+
+                    <p class="map-note">The map points to the general Aka Itiam area, not a verified shop address.</p>
+                </div>
+
+                <div>
+                    <iframe class="map-frame" title="Map showing Aka Itiam, Uyo, Akwa Ibom State, Nigeria"
+                        src="https://maps.google.com/maps?q=Aka%20Itiam%2C%20Uyo%2C%20Akwa%20Ibom%20State%2C%20Nigeria&z=14&output=embed"
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a class="logo" href="#home">
+                    <span>RENNI</span>
+                    </a>
+                    <p>Men's fashion with intention. Discover your look with RENNI by Victor Bassey in Uyo, Akwa Ibom
+                        State.</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#collections">Collections</a>
+                    <a href="#styles">Your Style</a>
+                    <a href="#location">Location</a>
+                    <a href="#booking">Contact</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year"></span> RENNI. All rights reserved.</span>
+                <span>Designed for confidence. Made for your style.</span>
+            </div>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float"
+        href="https://wa.me/2347015338203?text=Hello%20RENNI%2C%20I%27d%20like%20to%20make%20an%20enquiry."
+        target="_blank" rel="noopener noreferrer" aria-label="Contact RENNI on WhatsApp">✆</a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
